@@ -1,0 +1,9 @@
+SpeechRecognition
+pyttsx3
+pyaudio
+openai
+requests
+python-dotenv
+chromadb
+bleak
+sentence-transformers
